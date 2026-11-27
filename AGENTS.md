@@ -129,6 +129,10 @@
   `fix(ANSG): …`, `build(nix): …`, `docs: …`), a blank line, then a body
   that explains what changed and why.
 - Agent commits: `--author="son-of-anton-bot <307402699+son-of-anton-bot@users.noreply.github.com>"`.
+- End an agent commit's body with a `Model:` trailer naming the model that
+  wrote it: son-of-anton instances use `$SOA_MODEL` (e.g.
+  `Model: radiance/qwen3.8-27b`); other agents give their own model ID
+  (e.g. `Model: claude-opus-5-5`).
 - Stage explicit paths; never `git add .` or `git add -A`.
 - A `pre-commit` hook in `.githooks/` clang-formats staged C/C++ (including
   Geant4's `.cc`/`.hh`) with `LLVM, BreakStringLiterals: false` and
