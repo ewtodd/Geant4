@@ -69,7 +69,7 @@
   the gitignored symlink `macros/root_files`. Move a finished run's
   `output<run>.root` there under a descriptive name.
 - `Cd-Detector-Escape-Peaks` writes its runs straight into UM-ANSG's
-  `73mGe/root_files/geant4/<geometry>_<run>/`.
+  `73Ge/root_files/geant4/<geometry>_<run>/`.
 - Never delete simulation outputs without asking.
 <!---->
 ## Nix

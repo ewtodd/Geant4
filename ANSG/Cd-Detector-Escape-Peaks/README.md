@@ -1,7 +1,7 @@
 # Cd-Detector-Escape-Peaks
 
-Cd K X-ray escape from the 95.902 keV ¹¹³Cd(n,γ) line, for the 73mGe
-analysis in [UM-ANSG](https://github.com/ewtodd/UM-ANSG) (`73mGe/`), in the two Cd detectors. Both applications grew out of the
+Cd K X-ray escape from the 95.902 keV ¹¹³Cd(n,γ) line, for the 73Ge
+analysis in [UM-ANSG](https://github.com/ewtodd/UM-ANSG) (`73Ge/`), in the two Cd detectors. Both applications grew out of the
 former Post-OSU-Escape-Peaks (Pb K X-rays into the M400 CZT), each with its
 own geometry and `generator.cc`:
 
@@ -26,6 +26,6 @@ ANSG/Cd-Detector-Escape-Peaks/run_escape96.sh  # all five runs, or name some: cz
 Each run is 20 M primaries on 32 threads (`run96.mac`; `test96.mac` is a
 20 k-event check on 4 threads). The per-thread files are merged at the end of
 the run into one `output0.root` per run, written to
-`~/UM-ANSG/73mGe/root_files/geant4/<geometry>_<run>/` (override with
-`ESC96_OUT`). Plot them with `geant4/Escape96Plots.cpp` in UM-ANSG's 73mGe
+`~/UM-ANSG/73Ge/root_files/geant4/<geometry>_<run>/` (override with
+`ESC96_OUT`). Plot them with `geant4/Escape96Plots.cpp` in UM-ANSG's 73Ge
 shell.

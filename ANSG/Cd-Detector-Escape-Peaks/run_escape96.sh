@@ -10,17 +10,17 @@
 #   beam            an external 95.902 keV photon beam onto the crystal.
 # Each run is 20 M primaries on 32 threads. The sim merges the per-thread
 # files at the end of the run into one output0.root (one ntuple per crystal,
-# energy deposit in keV) in ~/UM-ANSG/73mGe/root_files/geant4/<geometry>_<run>,
+# energy deposit in keV) in ~/UM-ANSG/73Ge/root_files/geant4/<geometry>_<run>,
 # or in $ESC96_OUT/<geometry>_<run> when ESC96_OUT is set.
 # Builds and runs in this repo's Cd-Detector-Escape-Peaks shell; plots with
-# Escape96Plots.cpp in UM-ANSG's 73mGe shell.
+# Escape96Plots.cpp in UM-ANSG's 73Ge shell.
 #
 # Usage: run_escape96.sh [geometry_run ...]   (default: all five)
 set -euo pipefail
 
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 repo_root="$(git -C "$here" rev-parse --show-toplevel)"
-out_root="${ESC96_OUT:-$HOME/UM-ANSG/73mGe/root_files/geant4}"
+out_root="${ESC96_OUT:-$HOME/UM-ANSG/73Ge/root_files/geant4}"
 
 runs=("$@")
 if [ ${#runs[@]} -eq 0 ]; then
